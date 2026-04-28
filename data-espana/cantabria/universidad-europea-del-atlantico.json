@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "comunidad": "Cantabria",
+    "provincia": "Cantabria",
+    "universidad": "Universidad Europea del Atlántico"
+  },
+  "carreras": {
+    "General": {
+      "Grado en Ciencia y Tecnologías de los Alimentos": null,
+      "Grado en Ciencias Gastronómicas*": null,
+      "Grado en Ciencias de la Actividad Física y del Deporte": null,
+      "Grado en Educación Primaria": null,
+      "Grado en Ingeniería Informática": null,
+      "Grado en Ingeniería de Organización Industrial": null,
+      "Grado en Ingeniería de las Industrias Agrarias y Alimentarias": null,
+      "Grado en Lenguas Aplicadas": null,
+      "Grado en Nutrición Humana y Dietética": null,
+      "Grado en Periodismo": null,
+      "Grado en Psicología": null,
+      "Grado en Publicidad y Relaciones Públicas": null,
+      "Grado en Traducción y Enseñanza de Lenguas": null
+    }
+  }
+}

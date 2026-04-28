@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "comunidad": "Región de Murcia",
+    "provincia": "Murcia",
+    "universidad": "Universidad Politécnica de Cartagena"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Ingeniería Biomédica + Ingeniería Electrónica Industrial y Automática": 12.462,
+      "Doble Grado en Ingeniería Mecánica + Ingeniería en Diseño Industrial y Desarrollo de Producto": 12.185,
+      "Grado en Arquitectura Naval e Ingeniería de Sistemas Marinos": 7.859,
+      "Grado en Ciencia e Ingeniería de Datos": 10.335,
+      "Grado en Fundamentos de Arquitectura": 9.521,
+      "Grado en Ingeniería Biomédica": 12.321,
+      "Grado en Ingeniería Civil + Máster en Ingeniería de Caminos, Canales y Puertos": 8.46,
+      "Grado en Ingeniería Electrónica Industrial y Automática": 7.428,
+      "Grado en Ingeniería Eléctrica": 7.112,
+      "Grado en Ingeniería Mecánica": 9.41,
+      "Grado en Ingeniería Química Industrial": 7.263,
+      "Grado en Ingeniería en Diseño Industrial y Desarrollo de Producto": 10.422,
+      "Grado en Ingeniería en Sistemas de Telecomunicaciones": 7.527,
+      "Grado en Ingeniería en Tecnologías Industriales": 8.61,
+      "Grado en Ingeniería en Tecnologías Industriales + Máster en Ingeniería Industrial": 10.3
+    }
+  }
+}

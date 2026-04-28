@@ -1,0 +1,453 @@
+{
+  "Universidad de Extremadura||Grado en Administración y Gestión Pública": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Biología": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Bioquímica": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Biotecnología": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Matematicas II",
+      "Fisica"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Ciencias de la Actividad Física y del Deporte": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Criminología": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Derecho": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Economía": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Educación Infantil": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Educación Primaria": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Educación Social": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Enfermería": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Enología": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Estudios Ingleses": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Fisioterapia": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Física": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Historia y Patrimonio Histórico": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Latin II"
+    ],
+    "p01": [
+      "Griego II",
+      "Lengua Extranjera",
+      "Historia del Arte"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Ingeniería Eléctrica (Rama Industrial)": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Ingeniería Forestal y del Medio Natural": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Ingeniería Informática en Ingeniería de Computadores": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Ingeniería Informática en Ingeniería del Software": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Ingeniería Informática en Tecnologías de la Información": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Ingeniería Mecánica (Rama Industrial)": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Ingeniería Química Industrial": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Ingeniería en Diseño Industrial y Desarrollo de Productos": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Ingeniería en Tecnologías Industriales": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Matemáticas": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Medicina": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Periodismo": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Podología": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Psicología": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Biologia"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Química": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Relaciones Laborales y Recursos Humanos": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Terapia Ocupacional": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Extremadura||Grado en Veterinaria": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Extremadura||Ingeniería en Geoinformación y Geomática": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Extremadura||PCEO en Administración y Dirección de Empresa + Ingeniería Informática": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Extremadura||PCEO en Administración y Dirección de Empresas + Economía": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Extremadura||PCEO en Administración y Dirección de Empresas + Relaciones Laborales y Recursos Humanos": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Extremadura||PCEO en Criminología + Derecho": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Extremadura||PCEO en Derecho + Administración y Dirección de Empresas": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Extremadura||PCEO en Ingeniería Informática en Tecnologías de la Información + Ingeniería en Telemática": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Extremadura||PCEO en Matemáticas + Estadística": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Extremadura||PCEO en Periodismo + Comunicación Audiovisual": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Extremadura||PCEO en Periodismo + Información y Documentación": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  }
+}

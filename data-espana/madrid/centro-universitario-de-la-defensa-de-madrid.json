@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "comunidad": "Madrid",
+    "provincia": "Madrid",
+    "universidad": "Centro Universitario de la Defensa de Madrid"
+  },
+  "carreras": {
+    "General": {
+      "Grado en Medicina": 12.379
+    }
+  }
+}

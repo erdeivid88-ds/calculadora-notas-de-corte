@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "comunidad": "Cataluña",
+    "provincia": "LLeida",
+    "universidad": "Universitat de Lleida"
+  },
+  "carreras": {
+    "General": {
+      "Grado en Ciencias Biomédicas": 11.49,
+      "Grado en Medicina": 12.353
+    }
+  }
+}

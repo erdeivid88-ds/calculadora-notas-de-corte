@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "comunidad": "Cantabria",
+    "provincia": "Cantabria",
+    "universidad": "Universidad de Cantabria"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Administración y Dirección de Empresas + Economía": 11.787,
+      "Doble Grado en Administración y Dirección de Empresas + Relaciones Laborales": 9.725,
+      "Doble Grado en Derecho + Administración y Dirección de Empresas": 11.15,
+      "Doble Grado en Física + Matemáticas": 13.002,
+      "Doble Grado en Magisterio en Educación Infantil + Magisterio en Educación Primaria": 11.751,
+      "Grado en Administración y Dirección de Empresas": 5.0,
+      "Grado en Ciencias Biomédicas": 12.383,
+      "Grado en Derecho": 7.593,
+      "Grado en Economía": 5.0,
+      "Grado en Economía (Itinerario Bilingüe Internacional)": 7.822,
+      "Grado en Enfermería": 11.882,
+      "Grado en Física": 10.801,
+      "Grado en Geografía y Ordenación del Territorio": 5.0,
+      "Grado en Historia": 5.0,
+      "Grado en Ingeniería Civil (Itinerario Bilingüe Internacional)": 11.648,
+      "Grado en Ingeniería Civil (Mención en construcciones civiles)": 6.611,
+      "Grado en Ingeniería Electrónica Industrial y Automática": 5.0,
+      "Grado en Ingeniería Eléctrica": 5.0,
+      "Grado en Ingeniería Informática": 8.28,
+      "Grado en Ingeniería Marina": 5.0,
+      "Grado en Ingeniería Marítima": 5.0,
+      "Grado en Ingeniería Mecánica": 5.0,
+      "Grado en Ingeniería Náutica y Transporte Marítimo": 5.0,
+      "Grado en Ingeniería Química": 5.825,
+      "Grado en Ingeniería de Tecnologías de Telecomunicación": 6.83,
+      "Grado en Ingeniería de los Recursos Energéticos": 5.0,
+      "Grado en Ingeniería de los Recursos Mineros": 5.0,
+      "Grado en Ingeniería en Tecnologías Industriales": 7.856,
+      "Grado en Magisterio en Educación Infantil": 8.519,
+      "Grado en Magisterio en Educación Primaria": 9.149,
+      "Grado en Matemáticas": 9.023,
+      "Grado en Medicina": 12.727,
+      "Grado en Relaciones Laborales": 5.0
+    }
+  }
+}

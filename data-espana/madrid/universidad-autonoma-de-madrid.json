@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "comunidad": "Madrid",
+    "provincia": "Madrid",
+    "universidad": "Universidad Autónoma de Madrid"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Historia + Estudios Internacionales": 12.964,
+      "Doble Grado en Historia + Historia del Arte": 12.513,
+      "Doble Grado en Ingeniería Informática + Matemáticas": 13.136,
+      "Grado en Ingeniería Biomédica": 12.5,
+      "Grado en Medicina": 12.978
+    }
+  }
+}

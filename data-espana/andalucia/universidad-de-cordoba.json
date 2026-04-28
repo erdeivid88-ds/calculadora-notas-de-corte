@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "comunidad": "Andalucía",
+    "provincia": "Córdoba",
+    "universidad": "Universidad de Córdoba"
+  },
+  "carreras": {
+    "General": {
+      "Grado en Enfermería": 12.317,
+      "Grado en Medicina": 13.18,
+      "Grado en Veterinaria": 12.084
+    }
+  }
+}

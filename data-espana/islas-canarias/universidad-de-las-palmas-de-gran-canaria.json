@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "comunidad": "Islas Canarias",
+    "provincia": "Islas Canarias",
+    "universidad": "Universidad de Las Palmas de Gran Canaria"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Educación Infantil + Educación Primaria": 11.524,
+      "Doble Grado en Ingeniería en Organizacion Industrial + Administración y Dirección de Empresas": 5.0,
+      "Doble Grado en Traducción e Interpretación: Inglés-Alemán + Grado en Traducción e Interpretación: Inglés-Francés": 11.606,
+      "Grado en Biotecnología": 10.873,
+      "Grado en Ciencias de la Actividad Física y del Deporte": 9.872,
+      "Grado en Educación Infantil": 9.826,
+      "Grado en Educación Primaria": 10.111,
+      "Grado en Enfermería": 10.846,
+      "Grado en Fisioterapia": 10.942,
+      "Grado en Ingeniería Biomédica": 10.666,
+      "Grado en Ingeniería Civil": 5.0,
+      "Grado en Ingeniería Física y Matemática": 7.775,
+      "Grado en Ingeniería en Organización Industrial": 5.0,
+      "Grado en Lengua Española y Literaturas Hispánicas": 5.0,
+      "Grado en Medicina": 12.594,
+      "Grado en Turismo": 5.0,
+      "Grado en Veterinaria": 11.174
+    }
+  }
+}

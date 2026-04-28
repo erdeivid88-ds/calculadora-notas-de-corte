@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "comunidad": "La Rioja",
+    "provincia": "La Rioja",
+    "universidad": "Universidad Internacional de La Rioja"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en ADE + Finanzas y Contabilidad": null,
+      "Doble Grado en Derecho + Administración y Dirección de Empresas (ADE)": null,
+      "Doble Grado en Derecho + Ciencias Políticas": null,
+      "Doble Grado en Gestión Logística + ADE": null,
+      "Doble Grado en Maestro en Educación Infantil + Pedagogía": null,
+      "Doble Grado en Marketing + ADE": null,
+      "Doble grado en Maestro de Infantil y Primaria": null,
+      "Grado en Ciencias de la Actividad Física y del Deporte": null,
+      "Grado en Diseño de Interiores": null,
+      "Grado en Educación Social": null,
+      "Grado en Fotografía": null,
+      "Grado en Física": null,
+      "Grado en Gestión Logística": null,
+      "Grado en Historia del arte": null,
+      "Grado en Historia y Geografía": null,
+      "Grado en Humanidades": null,
+      "Grado en Ingeniería de Organización Industrial": null,
+      "Grado en Inteligencia y Analítica de Negocio": null,
+      "Grado en Maestro de Educación Primaria": null,
+      "Grado en Maestro de Educación Primaria (Grupo Bilingüe)": null,
+      "Grado en Marketing": null,
+      "Grado en Matemática Computacional": null,
+      "Grado en Música": null,
+      "Grado en Negocios Internacionales - Empresa": null,
+      "Grado en Nutrición": null,
+      "Grado en Pedagogía": null,
+      "Grado en Trabajo Social": null,
+      "Grado en Traducción e Interpretación": null,
+      "Grado en Turismo": null
+    }
+  }
+}

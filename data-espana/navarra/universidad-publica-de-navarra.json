@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "comunidad": "Navarra",
+    "provincia": "Navarra",
+    "universidad": "Universidad Pública de Navarra"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Administración y Dirección de Empresas + Derecho": 10.972,
+      "Doble Grado en Administración y Dirección de Empresas + Derecho (itinerario internacional) *": 10.94,
+      "Doble Grado en Administración y Dirección de Empresas + Economía Internacional": 10.547,
+      "Doble Grado en Ciencia de Datos + Administración y Dirección de Empresas": 12.0,
+      "Doble Grado en Ciencia de Datos + Biotecnología": 11.79,
+      "Doble Grado en Ciencias de la Actividad Física y del Deporte + Fisioterapia": 11.61,
+      "Doble Grado en Ingeniería Agroalimentaria y del Medio Rural + Innovación de Procesos y Productos Alimentarios (IAMR + IPPA)": 6.59,
+      "Doble Grado en Ingeniería en Tecnologías de Telecomunicación + Ingeniería Biomédica": 12.091,
+      "Doble Grado en Maestro en Educación Infantil + Maestro en Educación Primaria": 9.832,
+      "Doble Grado en Maestro en Educación Infantil + Maestro en Educación Primaria (Programa Internacional)": 11.248,
+      "Grado Dual en Ingeniería Térmica": 7.92,
+      "Grado en Administración y Dirección de Empresas": 8.7,
+      "Grado en Administración y Dirección de Empresas (Programa Internacional)": 11.1,
+      "Grado en Biotecnología": 10.964,
+      "Grado en Ciencia de Datos": 10.06,
+      "Grado en Ciencias": 5.0,
+      "Grado en Ciencias de la Actividad Física y del Deporte": 10.291,
+      "Grado en Derecho": 9.999,
+      "Grado en Economía": 8.42,
+      "Grado en Enfermería": 11.353,
+      "Grado en Fisioterapia": 10.462,
+      "Grado en Historia y Patrimonio": 6.133,
+      "Grado en Ingeniería Agroalimentaria y del Medio Rural": 5.0,
+      "Grado en Ingeniería Biomédica": 11.967,
+      "Grado en Ingeniería Eléctrica y Electrónica": 7.541,
+      "Grado en Ingeniería Informática": 7.825,
+      "Grado en Ingeniería Mecánica": 8.154,
+      "Grado en Ingeniería en Diseño Mecánico": 5.0,
+      "Grado en Ingeniería en Tecnologías Industriales": 8.65,
+      "Grado en Ingeniería en Tecnologías Industriales (Internacional)": 9.974,
+      "Grado en Ingeniería en Tecnologías de Telecomunicación": 7.79,
+      "Grado en Innovación de Procesos y Productos Alimentarios": 5.0,
+      "Grado en Maestro de Educación Infantil": 8.59,
+      "Grado en Maestro de Educación Primaria": 8.859,
+      "Grado en Maestro en Educación Infantil (Programa Internacional)": 9.223,
+      "Grado en Maestro en Educación Primaria (Programa Internacional)": 8.944,
+      "Grado en Medicina": 12.715,
+      "Grado en Psicología": 11.016,
+      "Grado en Relaciones Laborales y Recursos Humanos": 7.64,
+      "Grado en Sociología Aplicada": 5.0,
+      "Grado en Trabajo Social": 6.71
+    }
+  }
+}

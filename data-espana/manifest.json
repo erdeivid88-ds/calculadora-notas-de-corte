@@ -1,0 +1,484 @@
+{
+  "universidades": [
+    {
+      "comunidad": "Andalucía",
+      "provincia": "Almería",
+      "universidad": "Universidad de Almería",
+      "file": "andalucia/universidad-de-almeria.json"
+    },
+    {
+      "comunidad": "Andalucía",
+      "provincia": "Cádiz",
+      "universidad": "Universidad de Cádiz",
+      "file": "andalucia/universidad-de-cadiz.json"
+    },
+    {
+      "comunidad": "Andalucía",
+      "provincia": "Córdoba",
+      "universidad": "Universidad de Córdoba",
+      "file": "andalucia/universidad-de-cordoba.json"
+    },
+    {
+      "comunidad": "Andalucía",
+      "provincia": "Granada",
+      "universidad": "Universidad de Granada",
+      "file": "andalucia/universidad-de-granada.json"
+    },
+    {
+      "comunidad": "Andalucía",
+      "provincia": "Huelva",
+      "universidad": "Universidad de Huelva",
+      "file": "andalucia/universidad-de-huelva.json"
+    },
+    {
+      "comunidad": "Andalucía",
+      "provincia": "Jaén",
+      "universidad": "Universidad de Jaén",
+      "file": "andalucia/universidad-de-jaen.json"
+    },
+    {
+      "comunidad": "Andalucía",
+      "provincia": "Málaga",
+      "universidad": "Universidad de Málaga",
+      "file": "andalucia/universidad-de-malaga.json"
+    },
+    {
+      "comunidad": "Andalucía",
+      "provincia": "Sevilla",
+      "universidad": "Centro Universitario de Enfermería de Cruz Roja",
+      "file": "andalucia/centro-universitario-de-enfermeria-de-cruz-roja.json"
+    },
+    {
+      "comunidad": "Andalucía",
+      "provincia": "Sevilla",
+      "universidad": "Universidad Pablo de Olavide",
+      "file": "andalucia/universidad-pablo-de-olavide.json"
+    },
+    {
+      "comunidad": "Andalucía",
+      "provincia": "Sevilla",
+      "universidad": "Universidad de Sevilla",
+      "file": "andalucia/universidad-de-sevilla.json"
+    },
+    {
+      "comunidad": "Aragón",
+      "provincia": "Huesca",
+      "universidad": "E.U. de Enfermería de Huesca",
+      "file": "aragon/e-u-de-enfermeria-de-huesca.json"
+    },
+    {
+      "comunidad": "Aragón",
+      "provincia": "Huesca",
+      "universidad": "Universidad de Zaragoza",
+      "file": "aragon/universidad-de-zaragoza.json"
+    },
+    {
+      "comunidad": "Aragón",
+      "provincia": "Teruel",
+      "universidad": "E.U. de Enfermería de Teruel",
+      "file": "aragon/e-u-de-enfermeria-de-teruel.json"
+    },
+    {
+      "comunidad": "Aragón",
+      "provincia": "Zaragoza",
+      "universidad": "Centro Universitario de la Defensa “Academia General Militar”",
+      "file": "aragon/centro-universitario-de-la-defensa-academia-general-militar.json"
+    },
+    {
+      "comunidad": "Aragón",
+      "provincia": "Zaragoza",
+      "universidad": "E.U. Politécnica La Almunia",
+      "file": "aragon/e-u-politecnica-la-almunia.json"
+    },
+    {
+      "comunidad": "Asturias",
+      "provincia": "Asturias",
+      "universidad": "Facultad Padre Ossó",
+      "file": "asturias/facultad-padre-osso.json"
+    },
+    {
+      "comunidad": "Asturias",
+      "provincia": "Asturias",
+      "universidad": "Facultad de Enfermería de Gijón",
+      "file": "asturias/facultad-de-enfermeria-de-gijon.json"
+    },
+    {
+      "comunidad": "Asturias",
+      "provincia": "Asturias",
+      "universidad": "Universidad de Oviedo",
+      "file": "asturias/universidad-de-oviedo.json"
+    },
+    {
+      "comunidad": "Cantabria",
+      "provincia": "Cantabria",
+      "universidad": "Centro Universitario CIESE-Comillas",
+      "file": "cantabria/centro-universitario-ciese-comillas.json"
+    },
+    {
+      "comunidad": "Cantabria",
+      "provincia": "Cantabria",
+      "universidad": "E.U. de Turismo Altamira",
+      "file": "cantabria/e-u-de-turismo-altamira.json"
+    },
+    {
+      "comunidad": "Cantabria",
+      "provincia": "Cantabria",
+      "universidad": "Escuelas Universitarias Gimbernat y Tomás Cerdá",
+      "file": "cantabria/escuelas-universitarias-gimbernat-y-tomas-cerda.json"
+    },
+    {
+      "comunidad": "Cantabria",
+      "provincia": "Cantabria",
+      "universidad": "Universidad Europea del Atlántico",
+      "file": "cantabria/universidad-europea-del-atlantico.json"
+    },
+    {
+      "comunidad": "Cantabria",
+      "provincia": "Cantabria",
+      "universidad": "Universidad de Cantabria",
+      "file": "cantabria/universidad-de-cantabria.json"
+    },
+    {
+      "comunidad": "Castilla y León",
+      "provincia": "Burgos",
+      "universidad": "Universidad de Burgos",
+      "file": "castilla-y-leon/universidad-de-burgos.json"
+    },
+    {
+      "comunidad": "Castilla y León",
+      "provincia": "León",
+      "universidad": "Universidad de León",
+      "file": "castilla-y-leon/universidad-de-leon.json"
+    },
+    {
+      "comunidad": "Castilla y León",
+      "provincia": "Palencia",
+      "universidad": "Escuela Universitaria de Enfermería de Palencia &quot;Dr. Dacio Crespo&quot;",
+      "file": "castilla-y-leon/escuela-universitaria-de-enfermeria-de-palencia-y-quot-dr-dacio-crespo-y-quot.json"
+    },
+    {
+      "comunidad": "Castilla y León",
+      "provincia": "Salamanca",
+      "universidad": "Universidad de Salamanca",
+      "file": "castilla-y-leon/universidad-de-salamanca.json"
+    },
+    {
+      "comunidad": "Castilla y León",
+      "provincia": "Segovia",
+      "universidad": "Universidad de Valladolid",
+      "file": "castilla-y-leon/universidad-de-valladolid.json"
+    },
+    {
+      "comunidad": "Castilla y León",
+      "provincia": "Zamora",
+      "universidad": "E.U. de Enfermería de Zamora",
+      "file": "castilla-y-leon/e-u-de-enfermeria-de-zamora.json"
+    },
+    {
+      "comunidad": "Castilla y León",
+      "provincia": "Ávila",
+      "universidad": "E.U. de Enfermería de Ávila",
+      "file": "castilla-y-leon/e-u-de-enfermeria-de-avila.json"
+    },
+    {
+      "comunidad": "Castilla-La Mancha",
+      "provincia": "Albacete",
+      "universidad": "Universidad de Castilla - La Mancha",
+      "file": "castilla-la-mancha/universidad-de-castilla-la-mancha.json"
+    },
+    {
+      "comunidad": "Castilla-La Mancha",
+      "provincia": "Guadalajara",
+      "universidad": "Universidad de Alcalá",
+      "file": "castilla-la-mancha/universidad-de-alcala.json"
+    },
+    {
+      "comunidad": "Cataluña",
+      "provincia": "Barcelona",
+      "universidad": "Universitat Autònoma de Barcelona",
+      "file": "cataluna/universitat-aut-noma-de-barcelona.json"
+    },
+    {
+      "comunidad": "Cataluña",
+      "provincia": "Barcelona",
+      "universidad": "Universitat Politècnica de Catalunya",
+      "file": "cataluna/universitat-polit-cnica-de-catalunya.json"
+    },
+    {
+      "comunidad": "Cataluña",
+      "provincia": "Barcelona",
+      "universidad": "Universitat Pompeu Fabra",
+      "file": "cataluna/universitat-pompeu-fabra.json"
+    },
+    {
+      "comunidad": "Cataluña",
+      "provincia": "Barcelona",
+      "universidad": "Universitat de Barcelona",
+      "file": "cataluna/universitat-de-barcelona.json"
+    },
+    {
+      "comunidad": "Cataluña",
+      "provincia": "Barcelona",
+      "universidad": "Universitat de Vic - Universitat Central de Catalunya",
+      "file": "cataluna/universitat-de-vic-universitat-central-de-catalunya.json"
+    },
+    {
+      "comunidad": "Cataluña",
+      "provincia": "Girona",
+      "universidad": "Universitat de Girona",
+      "file": "cataluna/universitat-de-girona.json"
+    },
+    {
+      "comunidad": "Cataluña",
+      "provincia": "LLeida",
+      "universidad": "Universitat de Lleida",
+      "file": "cataluna/universitat-de-lleida.json"
+    },
+    {
+      "comunidad": "Cataluña",
+      "provincia": "Tarragona",
+      "universidad": "Universitat Rovira i Virgili",
+      "file": "cataluna/universitat-rovira-i-virgili.json"
+    },
+    {
+      "comunidad": "Ceuta y Melilla",
+      "provincia": "Ceuta",
+      "universidad": "Universidad de Granada",
+      "file": "ceuta-y-melilla/universidad-de-granada.json"
+    },
+    {
+      "comunidad": "Comunidad Valenciana",
+      "provincia": "Alicante",
+      "universidad": "Universidad Miguel Hernández de Elche",
+      "file": "comunidad-valenciana/universidad-miguel-hernandez-de-elche.json"
+    },
+    {
+      "comunidad": "Comunidad Valenciana",
+      "provincia": "Alicante",
+      "universidad": "Universidad de Alicante",
+      "file": "comunidad-valenciana/universidad-de-alicante.json"
+    },
+    {
+      "comunidad": "Comunidad Valenciana",
+      "provincia": "Castellón",
+      "universidad": "Universitat Jaume I",
+      "file": "comunidad-valenciana/universitat-jaume-i.json"
+    },
+    {
+      "comunidad": "Comunidad Valenciana",
+      "provincia": "Valencia",
+      "universidad": "Universitat Politècnica de València",
+      "file": "comunidad-valenciana/universitat-polit-cnica-de-val-ncia.json"
+    },
+    {
+      "comunidad": "Comunidad Valenciana",
+      "provincia": "Valencia",
+      "universidad": "Universitat de València",
+      "file": "comunidad-valenciana/universitat-de-val-ncia.json"
+    },
+    {
+      "comunidad": "Extremadura",
+      "provincia": "Badajoz",
+      "universidad": "Universidad de Extremadura",
+      "file": "extremadura/universidad-de-extremadura.json"
+    },
+    {
+      "comunidad": "Galicia",
+      "provincia": "A Coruña",
+      "universidad": "E.U. de Enfermería A Coruña",
+      "file": "galicia/e-u-de-enfermeria-a-coruna.json"
+    },
+    {
+      "comunidad": "Galicia",
+      "provincia": "A Coruña",
+      "universidad": "Universidade da Coruña",
+      "file": "galicia/universidade-da-coruna.json"
+    },
+    {
+      "comunidad": "Galicia",
+      "provincia": "A Coruña",
+      "universidad": "Universidade de Santiago de Compostela",
+      "file": "galicia/universidade-de-santiago-de-compostela.json"
+    },
+    {
+      "comunidad": "Galicia",
+      "provincia": "Lugo",
+      "universidad": "E.U. de Enfermería de Lugo",
+      "file": "galicia/e-u-de-enfermeria-de-lugo.json"
+    },
+    {
+      "comunidad": "Galicia",
+      "provincia": "Ourense",
+      "universidad": "E.U. de Enfermería de Ourense",
+      "file": "galicia/e-u-de-enfermeria-de-ourense.json"
+    },
+    {
+      "comunidad": "Galicia",
+      "provincia": "Ourense",
+      "universidad": "Universidade de Vigo",
+      "file": "galicia/universidade-de-vigo.json"
+    },
+    {
+      "comunidad": "Galicia",
+      "provincia": "Pontevedra",
+      "universidad": "Centro Universitario de la Defensa &quot;Escuela Naval Militar Marín&quot;",
+      "file": "galicia/centro-universitario-de-la-defensa-y-quot-escuela-naval-militar-marin-y-quot.json"
+    },
+    {
+      "comunidad": "Galicia",
+      "provincia": "Pontevedra",
+      "universidad": "E.U. de Enfermería (Povisa)",
+      "file": "galicia/e-u-de-enfermeria-povisa.json"
+    },
+    {
+      "comunidad": "Galicia",
+      "provincia": "Pontevedra",
+      "universidad": "E.U. de Enfermería de Meixoeiro",
+      "file": "galicia/e-u-de-enfermeria-de-meixoeiro.json"
+    },
+    {
+      "comunidad": "Galicia",
+      "provincia": "Pontevedra",
+      "universidad": "E.U. de Enfermería de Pontevedra",
+      "file": "galicia/e-u-de-enfermeria-de-pontevedra.json"
+    },
+    {
+      "comunidad": "Islas Baleares",
+      "provincia": "Baleares",
+      "universidad": "Adema - Escuela Universitaria",
+      "file": "islas-baleares/adema-escuela-universitaria.json"
+    },
+    {
+      "comunidad": "Islas Baleares",
+      "provincia": "Baleares",
+      "universidad": "Universitat de les Illes Balears",
+      "file": "islas-baleares/universitat-de-les-illes-balears.json"
+    },
+    {
+      "comunidad": "Islas Canarias",
+      "provincia": "Islas Canarias",
+      "universidad": "Universidad de La Laguna",
+      "file": "islas-canarias/universidad-de-la-laguna.json"
+    },
+    {
+      "comunidad": "Islas Canarias",
+      "provincia": "Islas Canarias",
+      "universidad": "Universidad de Las Palmas de Gran Canaria",
+      "file": "islas-canarias/universidad-de-las-palmas-de-gran-canaria.json"
+    },
+    {
+      "comunidad": "Islas Canarias",
+      "provincia": "Tenerife",
+      "universidad": "Escuela de Enfermería Nuestra Señora de Candelaria",
+      "file": "islas-canarias/escuela-de-enfermeria-nuestra-senora-de-candelaria.json"
+    },
+    {
+      "comunidad": "La Rioja",
+      "provincia": "La Rioja",
+      "universidad": "Universidad Internacional de La Rioja",
+      "file": "la-rioja/universidad-internacional-de-la-rioja.json"
+    },
+    {
+      "comunidad": "La Rioja",
+      "provincia": "La Rioja",
+      "universidad": "Universidad de La Rioja",
+      "file": "la-rioja/universidad-de-la-rioja.json"
+    },
+    {
+      "comunidad": "Madrid",
+      "provincia": "Madrid",
+      "universidad": "Centro Universitario de la Defensa de Madrid",
+      "file": "madrid/centro-universitario-de-la-defensa-de-madrid.json"
+    },
+    {
+      "comunidad": "Madrid",
+      "provincia": "Madrid",
+      "universidad": "Centro Universitario de la Guardia Civil",
+      "file": "madrid/centro-universitario-de-la-guardia-civil.json"
+    },
+    {
+      "comunidad": "Madrid",
+      "provincia": "Madrid",
+      "universidad": "Universidad Autónoma de Madrid",
+      "file": "madrid/universidad-autonoma-de-madrid.json"
+    },
+    {
+      "comunidad": "Madrid",
+      "provincia": "Madrid",
+      "universidad": "Universidad Carlos III de Madrid",
+      "file": "madrid/universidad-carlos-iii-de-madrid.json"
+    },
+    {
+      "comunidad": "Madrid",
+      "provincia": "Madrid",
+      "universidad": "Universidad Complutense de Madrid",
+      "file": "madrid/universidad-complutense-de-madrid.json"
+    },
+    {
+      "comunidad": "Madrid",
+      "provincia": "Madrid",
+      "universidad": "Universidad Politécnica de Madrid",
+      "file": "madrid/universidad-politecnica-de-madrid.json"
+    },
+    {
+      "comunidad": "Madrid",
+      "provincia": "Madrid",
+      "universidad": "Universidad Rey Juan Carlos",
+      "file": "madrid/universidad-rey-juan-carlos.json"
+    },
+    {
+      "comunidad": "Madrid",
+      "provincia": "Madrid",
+      "universidad": "Universidad de Alcalá",
+      "file": "madrid/universidad-de-alcala.json"
+    },
+    {
+      "comunidad": "Navarra",
+      "provincia": "Navarra",
+      "universidad": "Universidad Pública de Navarra",
+      "file": "navarra/universidad-publica-de-navarra.json"
+    },
+    {
+      "comunidad": "Navarra",
+      "provincia": "Navarra",
+      "universidad": "Universidad de Navarra",
+      "file": "navarra/universidad-de-navarra.json"
+    },
+    {
+      "comunidad": "País Vasco",
+      "provincia": "Guipúzcoa",
+      "universidad": "Universidad del País Vasco",
+      "file": "pais-vasco/universidad-del-pais-vasco.json"
+    },
+    {
+      "comunidad": "País Vasco",
+      "provincia": "Álava",
+      "universidad": "E.U. de Enfermería de Vitoria-Gasteiz",
+      "file": "pais-vasco/e-u-de-enfermeria-de-vitoria-gasteiz.json"
+    },
+    {
+      "comunidad": "Región de Murcia",
+      "provincia": "Murcia",
+      "universidad": "Centro Universitario de la Defensa &quot;Academia General del Aire&quot;",
+      "file": "region-de-murcia/centro-universitario-de-la-defensa-y-quot-academia-general-del-aire-y-quot.json"
+    },
+    {
+      "comunidad": "Región de Murcia",
+      "provincia": "Murcia",
+      "universidad": "ISEN Centro Universitario",
+      "file": "region-de-murcia/isen-centro-universitario.json"
+    },
+    {
+      "comunidad": "Región de Murcia",
+      "provincia": "Murcia",
+      "universidad": "Universidad Politécnica de Cartagena",
+      "file": "region-de-murcia/universidad-politecnica-de-cartagena.json"
+    },
+    {
+      "comunidad": "Región de Murcia",
+      "provincia": "Murcia",
+      "universidad": "Universidad de Murcia",
+      "file": "region-de-murcia/universidad-de-murcia.json"
+    }
+  ]
+}

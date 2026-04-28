@@ -1,0 +1,452 @@
+{
+  "E.U. de Enfermería de Zamora||Grado en Enfermería": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "E.U. de Enfermería de Ávila||Grado en Enfermería": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Escuela Universitaria de Enfermería de Palencia &quot;Dr. Dacio Crespo&quot;||Grado en Enfermería": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Burgos||Doble Grado en Ingeniería Mecánica + Ingeniería Electrónica Industrial y Automática": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Burgos||Grado en Enfermería": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Burgos||Grado en Matemática Aplicada y Computación": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de León||Grado en Biotecnología": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Matematicas II",
+      "Fisica"
+    ]
+  },
+  "Universidad de León||Grado en Ciencias de la Actividad Física y del Deporte": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de León||Grado en Enfermería": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de León||Grado en Fisioterapia": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de León||Grado en Ingeniería Aeroespacial": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de León||Grado en Ingeniería de Datos e Inteligencia Artificial": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de León||Grado en Veterinaria": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Salamanca||Doble Grado en Administración y Dirección de Empresas + Derecho": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Salamanca||Doble Grado en Biotecnología + Farmacia": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Salamanca||Doble Grado en Criminología + Derecho": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Salamanca||Doble Grado en Derecho + Ciencia Política y Administración Pública": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Salamanca||Doble Grado en Estadística + Ingeniería Informática": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Salamanca||Doble Grado en Farmacia + Gestión de Pequeñas y Medianas Empresas (PYMES)": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Salamanca||Doble Grado en Física + Matemáticas": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Salamanca||Doble Grado en Maestro en Educación Primaria + Maestro en Educación Infantil": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Salamanca||Doble Grado en Traducción e Interpretación + Derecho": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Salamanca||Grado en Biotecnología": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Matematicas II",
+      "Fisica"
+    ]
+  },
+  "Universidad de Salamanca||Grado en Enfermería": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Salamanca||Grado en Farmacia": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Salamanca||Grado en Fisioterapia": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Salamanca||Grado en Física": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Salamanca||Grado en Matemáticas": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Salamanca||Grado en Medicina": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Salamanca||Grado en Odontología": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Salamanca||Grado en Psicología": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Biologia"
+    ]
+  },
+  "Universidad de Salamanca||Grado en Traducción e Interpretación": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Valladolid||Doble Grado en Física + Química": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Valladolid||Grado en Biomedicina y Terapias Avanzadas": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Valladolid||Grado en Ciencias de la Actividad Física y del Deporte": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Valladolid||Grado en Enfermería": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Valladolid||Grado en Fisioterapia": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Valladolid||Grado en Física": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Valladolid||Grado en Ingeniería Biomédica": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Valladolid||Grado en Matemáticas": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Valladolid||Grado en Medicina": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Valladolid||Programa de Estudios Conjunto de Grado en Derecho y Grado en Administración y Dirección de Empresas": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Valladolid||Programa de Estudios Conjunto de Grado en Estadística y Grado en Ingeniería Informática": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Valladolid||Programa de Estudios Conjunto de Grado en Matemáticas + Grado en Física": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Valladolid||Programa de Estudios Conjunto de Grado en Matemáticas y Grado en Ingeniería Informática de Servicios y Aplicaciones": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  }
+}

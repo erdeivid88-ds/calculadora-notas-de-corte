@@ -1,0 +1,443 @@
+{
+  "Centro Universitario de la Defensa “Academia General Militar”||Grado en Ingeniería de Organización Industrial": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "E.U. Politécnica La Almunia||Doble Grado en Ingeniería Mecatrónica + Ingeniería de Organización Industrial": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "E.U. de Enfermería de Huesca||Grado en Enfermería": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "E.U. de Enfermería de Teruel||Grado en Enfermería": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Zaragoza||Doble Grado en Derecho + Administración y Dirección de Empresas": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Zaragoza||Doble Grado en Física + Matemáticas": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Zaragoza||Doble Grado en Ingeniería Informática + Administración y Dirección de Empresas": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Zaragoza||Doble Grado en Matemáticas + Ingeniería Informática": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Zaragoza||Doble Grado en Nutrición Humana y Dietética + Ciencias de la Actividad Física y del Deporte": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Administración y Dirección de Empresas": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Bellas Artes": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Biotecnología": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Matematicas II",
+      "Fisica"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Ciencia y Tecnología de los Alimentos": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Ciencias Ambientales": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Matematicas II",
+      "Fisica"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Ciencias de la Actividad Física y del Deporte": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Derecho": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Enfermería": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Estudios Ingleses": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Estudios en Arquitectura": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Filología Hispánica": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Finanzas y Contabilidad": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Fisioterapia": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Física": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Geografía y Ordenación del Territorio": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Geología": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Matematicas II",
+      "Fisica"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Gestión de Información y Contenidos Digitales": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Ingeniería Biomédica": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Ingeniería Electrónica y Automática": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Ingeniería Informática": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Ingeniería Mecánica": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Ingeniería de Tecnologías Industriales": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Ingeniería en Diseño Industrial y Desarrollo de Producto": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Lenguas Modernas": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Latin II"
+    ],
+    "p01": [
+      "Griego II",
+      "Lengua Extranjera",
+      "Historia del Arte"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Magisterio en Educación Infantil": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Magisterio en Educación Primaria": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Marketing e Investigación de Mercados": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Matemáticas": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Medicina": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Odontología": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Periodismo": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Psicología": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Biologia"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Terapia Ocupacional": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Veterinaria": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Zaragoza||Grado en Óptica y Optometría": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  }
+}

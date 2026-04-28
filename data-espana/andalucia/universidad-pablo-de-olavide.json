@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "comunidad": "Andalucía",
+    "provincia": "Sevilla",
+    "universidad": "Universidad Pablo de Olavide"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Relaciones Internacionales + Ciencias Políticas y de la Administración": 12.799,
+      "Doble Grado en Relaciones Internacionales + Derecho": 13.244,
+      "Doble Grado en Traducción e Interpretación (Francés) + Relaciones Internacionales": 12.729,
+      "Grado en Biotecnología": 12.177,
+      "Grado en Relaciones Internacionales": 12.48
+    }
+  }
+}

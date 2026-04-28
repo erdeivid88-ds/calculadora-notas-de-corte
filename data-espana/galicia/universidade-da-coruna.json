@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "comunidad": "Galicia",
+    "provincia": "A Coruña",
+    "universidad": "Universidade da Coruña"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Ingeniería Informática + Ciencia e Ingeniería de Datos": 10.532,
+      "Grado en Ciencias de la Actividad Física y del Deporte": 10.07,
+      "Grado en Creación Digital, Animación y Videojuegos": 10.776,
+      "Grado en Enfermería": 11.67,
+      "Grado en Fisioterapia": 11.102,
+      "Grado en Gestión Industrial de la Moda": 10.316,
+      "Grado en Inteligencia Artificial (Interuniversitario UDC-USC-UDV)": 10.382,
+      "Grado en Relaciones Internacionales (Interuniversitario UDC-UDV)": 10.678,
+      "Simultaneidad de Grados en Administración y Dirección de Empresas (ADE) + Derecho": 10.364,
+      "Simultaneidad de Grados en Español + Gallego-Portugués": 11.76,
+      "Simultaneidad de Grados en Ingeniería Mecánica + Ingeniería Naval y Oceánica": 10.375
+    }
+  }
+}

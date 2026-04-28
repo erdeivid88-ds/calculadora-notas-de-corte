@@ -1,0 +1,372 @@
+{
+  "Universidad de Alcalá||Doble Grado en Magisterio de Educación Infantil + Magisterio de Educación Primaria (Guadalajara)": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Alcalá||Grado en Administración y Dirección de Empresas": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Alcalá||Grado en Arquitectura Técnica y Edificación": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Alcalá||Grado en Comunicación Audiovisual": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Alcalá||Grado en Enfermería": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Alcalá||Grado en Magisterio de Educación Infantil": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Alcalá||Grado en Magisterio de Educación Primaria": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Alcalá||Grado en Matemáticas y Computación": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Alcalá||Grado en Medicina": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Doble Grado en Derecho + Administración y Dirección de Empresas": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Doble Grado en Derecho + Estudios Internacionales": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Doble Grado en Enfermería + Podología": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Doble Grado en Ingeniería Agrícola y Agroalimentaria + Biotecnología": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Doble Grado en Ingeniería Informática + Administración y Dirección de Empresas": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Doble Grado en Maestro en Educación Primaria + Maestro en Educación Infantil": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Arquitectura": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Bioquímica": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Biotecnología": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Matematicas II",
+      "Fisica"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Ciencias de la Actividad Física y del Deporte": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Criminología": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Enfermería": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Estudios Internacionales": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Farmacia": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Fisioterapia": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Física": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Ingeniería Aeroespacial": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Ingeniería Biomédica": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Ingeniería Electrónica Industrial y Automática": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Ingeniería Electrónica Industrial y Autómatica": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Ingeniería Mecánica": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Maestro en Educación Infantil": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Maestro en Educación Primaria": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Matemáticas": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Medicina": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Podología": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Psicología": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Biologia"
+    ]
+  },
+  "Universidad de Castilla - La Mancha||Grado en Terapia Ocupacional": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  }
+}

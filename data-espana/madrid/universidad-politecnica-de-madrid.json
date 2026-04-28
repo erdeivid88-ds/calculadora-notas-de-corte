@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "comunidad": "Madrid",
+    "provincia": "Madrid",
+    "universidad": "Universidad Politécnica de Madrid"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Ingeniería en Diseño Industrial y Desarrollo del Producto + Ingeniería Mecánica": 12.878,
+      "Grado en Biotecnología": 12.728,
+      "Grado en Fundamentos de la Arquitectura + Máster Universitario en Arquitectura (Programa de Arquitecto/a)": 13.089,
+      "Grado en Ingeniería Aeroespacial": 12.484,
+      "Grado en Ingeniería Biomédica": 12.553,
+      "Grado en Ingeniería Biomédica + Máster Universitario en Ingeniería Biomédica (Programa de Ingeniero/a Biomédico/a)": 13.15,
+      "Grado en Ingeniería de Organización": 12.636,
+      "Grado en Ingeniería de Tecnologías Aeroespaciales": 12.363,
+      "Grado en Ingeniería de Tecnologías Aeroespaciales + Máster Universitario en Ingeniería Aeronáutica (Programa de Ingeniero Aeronáutico)": 13.411,
+      "Grado en Ingeniería de Tecnologías Industriales + Máster Universitario en Ingeniería Industrial (Programa de Ingeniero/a Industrial)": 13.525,
+      "Grado en Ingeniería en Diseño Industrial y Desarrollo de Producto": 12.461
+    }
+  }
+}

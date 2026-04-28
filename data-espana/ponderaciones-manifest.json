@@ -1,0 +1,94 @@
+{
+  "items": [
+    {
+      "comunidad": "Andalucía",
+      "file": "data-espana/ponderaciones/andalucia.json",
+      "count": 59
+    },
+    {
+      "comunidad": "Aragón",
+      "file": "data-espana/ponderaciones/aragon.json",
+      "count": 44
+    },
+    {
+      "comunidad": "Asturias",
+      "file": "data-espana/ponderaciones/asturias.json",
+      "count": 50
+    },
+    {
+      "comunidad": "Cantabria",
+      "file": "data-espana/ponderaciones/cantabria.json",
+      "count": 50
+    },
+    {
+      "comunidad": "Castilla y León",
+      "file": "data-espana/ponderaciones/castilla-y-leon.json",
+      "count": 45
+    },
+    {
+      "comunidad": "Castilla-La Mancha",
+      "file": "data-espana/ponderaciones/castilla-la-mancha.json",
+      "count": 37
+    },
+    {
+      "comunidad": "Cataluña",
+      "file": "data-espana/ponderaciones/cataluna.json",
+      "count": 49
+    },
+    {
+      "comunidad": "Ceuta y Melilla",
+      "file": "data-espana/ponderaciones/ceuta-y-melilla.json",
+      "count": 19
+    },
+    {
+      "comunidad": "Comunidad Valenciana",
+      "file": "data-espana/ponderaciones/comunidad-valenciana.json",
+      "count": 49
+    },
+    {
+      "comunidad": "Extremadura",
+      "file": "data-espana/ponderaciones/extremadura.json",
+      "count": 45
+    },
+    {
+      "comunidad": "Galicia",
+      "file": "data-espana/ponderaciones/galicia.json",
+      "count": 50
+    },
+    {
+      "comunidad": "Islas Baleares",
+      "file": "data-espana/ponderaciones/islas-baleares.json",
+      "count": 40
+    },
+    {
+      "comunidad": "Islas Canarias",
+      "file": "data-espana/ponderaciones/islas-canarias.json",
+      "count": 48
+    },
+    {
+      "comunidad": "La Rioja",
+      "file": "data-espana/ponderaciones/la-rioja.json",
+      "count": 50
+    },
+    {
+      "comunidad": "Madrid",
+      "file": "data-espana/ponderaciones/madrid.json",
+      "count": 58
+    },
+    {
+      "comunidad": "Navarra",
+      "file": "data-espana/ponderaciones/navarra.json",
+      "count": 50
+    },
+    {
+      "comunidad": "País Vasco",
+      "file": "data-espana/ponderaciones/pais-vasco.json",
+      "count": 44
+    },
+    {
+      "comunidad": "Región de Murcia",
+      "file": "data-espana/ponderaciones/region-de-murcia.json",
+      "count": 49
+    }
+  ]
+}

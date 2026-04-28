@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "comunidad": "La Rioja",
+    "provincia": "La Rioja",
+    "universidad": "Universidad de La Rioja"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Ingeniería Agrícola + Enología": null,
+      "Doble Grado en Matemáticas + Ingeniería Informática": null,
+      "Grado en Administración y Dirección de Empresas": 5.0,
+      "Grado en Derecho": 8.749,
+      "Grado en Educación Infantil": 7.951,
+      "Grado en Educación Primaria": 8.077,
+      "Grado en Enfermería": 10.969,
+      "Grado en Enología": 5.0,
+      "Grado en Estudios Ingleses": 5.0,
+      "Grado en Geografía e Historia": 5.0,
+      "Grado en Ingeniería Agrícola": 5.0,
+      "Grado en Ingeniería Electrónica Industrial y Automática": 7.65,
+      "Grado en Ingeniería Eléctrica": 5.0,
+      "Grado en Ingeniería Informática": 7.83,
+      "Grado en Ingeniería Mecánica": 5.914,
+      "Grado en Lengua y Literatura Hispánica": 5.0,
+      "Grado en Matemáticas": 11.389,
+      "Grado en Química": 7.884,
+      "Grado en Relaciones Laborales y Recursos Humanos": 5.0,
+      "Grado en Trabajo Social": 5.0,
+      "Grado en Turismo": 5.0
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "comunidad": "Cataluña",
+    "provincia": "Barcelona",
+    "universidad": "Universitat Politècnica de Catalunya"
+  },
+  "carreras": {
+    "General": {
+      "Grado en Ciencia e Ingeniería de Datos": 12.514,
+      "Grado en Ingeniería Biomédica": 11.946,
+      "Grado en Ingeniería Civil + Máster Universitario en Ingeniería de Caminos, Canales y Puertos (PARS Ingeniero/a de Caminos, Canales y Puertos)": 11.498,
+      "Grado en Ingeniería Física": 12.61,
+      "Grado en Ingeniería Informática + Máster Universitario en Ingeniería Informática (Programa de Ingeniero/a en Informática)": 11.838,
+      "Grado en Ingeniería de Vehículos Aeroespaciales": 12.5,
+      "Grado en Ingeniería en Tecnologías Aeroespaciales + Máster Universitario en Ingeniería Aeronáutica (Programa Ingeniero/a Aeronáutico/a)": 12.93,
+      "Grado en Inteligencia Artificial": 11.894,
+      "Grado en Matemáticas": 12.644,
+      "Grado en Tecnologías Industriales y Análisis Económico + Máster Universitario en Ingeniería Industrial (Programa de Ingeniero/a Industrial y Análisis Económico)": 12.54
+    }
+  }
+}

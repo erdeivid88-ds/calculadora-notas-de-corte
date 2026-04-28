@@ -1,0 +1,503 @@
+{
+  "Universidad Pública de Navarra||Doble Grado en Administración y Dirección de Empresas + Derecho": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad Pública de Navarra||Doble Grado en Administración y Dirección de Empresas + Derecho (itinerario internacional) *": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad Pública de Navarra||Doble Grado en Administración y Dirección de Empresas + Economía Internacional": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Pública de Navarra||Doble Grado en Ciencia de Datos + Administración y Dirección de Empresas": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Pública de Navarra||Doble Grado en Ciencia de Datos + Biotecnología": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Matematicas II",
+      "Fisica"
+    ]
+  },
+  "Universidad Pública de Navarra||Doble Grado en Ciencias de la Actividad Física y del Deporte + Fisioterapia": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Pública de Navarra||Doble Grado en Ingeniería Agroalimentaria y del Medio Rural + Innovación de Procesos y Productos Alimentarios (IAMR + IPPA)": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad Pública de Navarra||Doble Grado en Ingeniería en Tecnologías de Telecomunicación + Ingeniería Biomédica": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad Pública de Navarra||Doble Grado en Maestro en Educación Infantil + Maestro en Educación Primaria": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Pública de Navarra||Doble Grado en Maestro en Educación Infantil + Maestro en Educación Primaria (Programa Internacional)": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado Dual en Ingeniería Térmica": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Administración y Dirección de Empresas": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Administración y Dirección de Empresas (Programa Internacional)": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Biotecnología": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Matematicas II",
+      "Fisica"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Ciencia de Datos": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Ciencias": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Ciencias de la Actividad Física y del Deporte": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Derecho": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Economía": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Enfermería": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Fisioterapia": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Historia y Patrimonio": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Latin II"
+    ],
+    "p01": [
+      "Griego II",
+      "Lengua Extranjera",
+      "Historia del Arte"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Ingeniería Agroalimentaria y del Medio Rural": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Ingeniería Biomédica": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Ingeniería Eléctrica y Electrónica": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Ingeniería Informática": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Ingeniería Mecánica": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Ingeniería en Diseño Mecánico": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Ingeniería en Tecnologías Industriales": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Ingeniería en Tecnologías Industriales (Internacional)": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Ingeniería en Tecnologías de Telecomunicación": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Innovación de Procesos y Productos Alimentarios": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Maestro de Educación Infantil": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Maestro de Educación Primaria": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Maestro en Educación Infantil (Programa Internacional)": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Maestro en Educación Primaria (Programa Internacional)": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Medicina": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Psicología": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Biologia"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Relaciones Laborales y Recursos Humanos": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Sociología Aplicada": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Biologia"
+    ]
+  },
+  "Universidad Pública de Navarra||Grado en Trabajo Social": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Biologia"
+    ]
+  },
+  "Universidad de Navarra||Doble Grado en Administración y Dirección de Empresas + Derecho": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Navarra||Doble Grado en Filosofía + Periodismo": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Navarra||Doble Grado en Química + Bioquímica": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Navarra||Grado en Derecho + Global Law Program": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de Navarra||Grado en Magisterio en Educación Primaria": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de Navarra||Grado en Nutrición Humana y Dietética": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de Navarra||Grado en Pedagogía": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Biologia"
+    ]
+  },
+  "Universidad de Navarra||Grado en Psicología": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Biologia"
+    ]
+  },
+  "Universidad de Navarra||Grado en Relaciones Internacionales + Derecho": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  }
+}

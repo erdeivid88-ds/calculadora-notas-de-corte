@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "comunidad": "Castilla y León",
+    "provincia": "Burgos",
+    "universidad": "Universidad de Burgos"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Ingeniería Mecánica + Ingeniería Electrónica Industrial y Automática": 10.649,
+      "Grado en Enfermería": 11.23,
+      "Grado en Matemática Aplicada y Computación": 10.066
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "comunidad": "Cataluña",
+    "provincia": "Barcelona",
+    "universidad": "Universitat Pompeu Fabra"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Derecho + Administración y Dirección de Empresas/Economía": 11.426,
+      "Grado en Ciencias Biomédicas": 11.88,
+      "Grado en Comunicación Audiovisual": 11.659,
+      "Grado en Estudios Globales (Global Studies)": 11.724,
+      "Grado en Estudios Internacionales de Economía y Empresa (International Business Economics)": 12.214,
+      "Grado en Filosofía, Política y Economía (Interuniversitario UPF-UC3M-UAM)": 12.046,
+      "Grado en Ingeniería Biomédica": 12.398,
+      "Grado en Ingeniería Matemática en Ciencia de Datos": 11.716,
+      "Grado en Medicina": 12.516,
+      "Grado en Publicidad y Relaciones Públicas": 11.43
+    }
+  }
+}

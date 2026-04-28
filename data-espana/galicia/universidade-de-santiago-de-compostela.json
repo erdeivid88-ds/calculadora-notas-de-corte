@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "comunidad": "Galicia",
+    "provincia": "A Coruña",
+    "universidad": "Universidade de Santiago de Compostela"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Comunicación Audiovisual + Periodismo": 12.522,
+      "Doble Grado en Farmacia + Óptica y Optometría": 10.974,
+      "Doble Grado en Ingeniería Informática + Matemáticas": 12.728,
+      "Doble Grado en Maestro en Educación Infantil + Educación Primaria": 12.114,
+      "Doble Grado en Matemáticas + Física": 13.314,
+      "Doble Grado en Química + Física": 11.304,
+      "Grado en Biotecnología": 12.339,
+      "Grado en Criminología": 9.97,
+      "Grado en Enfermería": 11.554,
+      "Grado en Farmacia": 10.86,
+      "Grado en Física": 11.71,
+      "Grado en Ingeniería Informática": 10.086,
+      "Grado en Ingeniería Química": 9.916,
+      "Grado en Inteligencia Artificial": 10.846,
+      "Grado en Matemáticas": 12.254,
+      "Grado en Medicina": 12.742,
+      "Grado en Odontología": 12.723,
+      "Grado en Psicología": 11.306,
+      "Grado en Química": 10.298,
+      "Grado en Veterinaria": 11.3
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "comunidad": "Castilla y León",
+    "provincia": "Salamanca",
+    "universidad": "Universidad de Salamanca"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Administración y Dirección de Empresas + Derecho": 10.194,
+      "Doble Grado en Biotecnología + Farmacia": 13.326,
+      "Doble Grado en Criminología + Derecho": 12.123,
+      "Doble Grado en Derecho + Ciencia Política y Administración Pública": 11.542,
+      "Doble Grado en Estadística + Ingeniería Informática": 11.31,
+      "Doble Grado en Farmacia + Gestión de Pequeñas y Medianas Empresas (PYMES)": 10.701,
+      "Doble Grado en Física + Matemáticas": 11.334,
+      "Doble Grado en Maestro en Educación Primaria + Maestro en Educación Infantil": 10.284,
+      "Doble Grado en Traducción e Interpretación + Derecho": 12.06,
+      "Grado en Biotecnología": 12.468,
+      "Grado en Enfermería": 12.04,
+      "Grado en Farmacia": 10.852,
+      "Grado en Fisioterapia": 11.591,
+      "Grado en Física": 11.99,
+      "Grado en Matemáticas": 12.666,
+      "Grado en Medicina": 12.787,
+      "Grado en Odontología": 12.836,
+      "Grado en Psicología": 10.674,
+      "Grado en Traducción e Interpretación": 10.379
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "comunidad": "Comunidad Valenciana",
+    "provincia": "Valencia",
+    "universidad": "Universitat de València"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Administración y Dirección de Empresas + Derecho": 11.4,
+      "Doble Grado en Derecho + Ciencias Políticas y de la Administración Pública": 11.358,
+      "Doble Grado en Derecho + Economía": 10.934,
+      "Doble Grado en Farmacia + Nutrición Humana y Dietética": 11.479,
+      "Doble Grado en Física + Matemáticas": 13.294,
+      "Doble Grado en Física + Química": 11.96,
+      "Doble Grado en Matemáticas + Ingeniería Informática": 12.31,
+      "Doble Grado en Matemáticas + Ingeniería Telemática": 11.082,
+      "Grado en Bioquímica y Ciencias Biomédicas": 12.092,
+      "Grado en Biotecnología": 11.32,
+      "Grado en Enfermería": 11.135,
+      "Grado en Fisioterapia": 11.011,
+      "Grado en Física": 12.363,
+      "Grado en Inteligencia y Analítica de Negocios": 11.42,
+      "Grado en Matemáticas": 11.394,
+      "Grado en Medicina": 12.803,
+      "Grado en Negocios Internacionales (International Business)": 11.647,
+      "Grado en Odontología": 12.646
+    }
+  }
+}

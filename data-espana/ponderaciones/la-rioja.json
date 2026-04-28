@@ -1,0 +1,506 @@
+{
+  "Universidad Internacional de La Rioja||Doble Grado en ADE + Finanzas y Contabilidad": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Doble Grado en Derecho + Administración y Dirección de Empresas (ADE)": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Doble Grado en Derecho + Ciencias Políticas": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Doble Grado en Gestión Logística + ADE": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Doble Grado en Maestro en Educación Infantil + Pedagogía": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Biologia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Doble Grado en Marketing + ADE": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Doble grado en Maestro de Infantil y Primaria": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Ciencias de la Actividad Física y del Deporte": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Diseño de Interiores": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Educación Social": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Fotografía": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Física": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Gestión Logística": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Historia del arte": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Latin II"
+    ],
+    "p01": [
+      "Griego II",
+      "Lengua Extranjera",
+      "Historia del Arte"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Historia y Geografía": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Latin II"
+    ],
+    "p01": [
+      "Griego II",
+      "Lengua Extranjera",
+      "Historia del Arte"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Humanidades": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Ingeniería de Organización Industrial": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Inteligencia y Analítica de Negocio": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Maestro de Educación Primaria": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Maestro de Educación Primaria (Grupo Bilingüe)": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Marketing": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Matemática Computacional": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Música": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Negocios Internacionales - Empresa": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Nutrición": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Pedagogía": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Biologia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Trabajo Social": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Biologia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Traducción e Interpretación": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad Internacional de La Rioja||Grado en Turismo": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de La Rioja||Doble Grado en Ingeniería Agrícola + Enología": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de La Rioja||Doble Grado en Matemáticas + Ingeniería Informática": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Administración y Dirección de Empresas": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Derecho": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Geografia"
+    ],
+    "p01": [
+      "Lengua Extranjera",
+      "Matematicas Aplicadas a las CCSS"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Educación Infantil": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Educación Primaria": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Enfermería": {
+    "p02": [
+      "Biologia",
+      "Quimica"
+    ],
+    "p01": [
+      "Fisica",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Enología": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Estudios Ingleses": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Geografía e Historia": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Latin II"
+    ],
+    "p01": [
+      "Griego II",
+      "Lengua Extranjera",
+      "Historia del Arte"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Ingeniería Agrícola": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Ingeniería Electrónica Industrial y Automática": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Ingeniería Eléctrica": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Ingeniería Informática": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Ingeniería Mecánica": {
+    "p02": [
+      "Matematicas II",
+      "Fisica"
+    ],
+    "p01": [
+      "Dibujo Tecnico II",
+      "Tecnologia e Ingenieria II"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Lengua y Literatura Hispánica": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Latin II"
+    ],
+    "p01": [
+      "Griego II",
+      "Lengua Extranjera",
+      "Historia del Arte"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Matemáticas": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Química": {
+    "p02": [
+      "Matematicas II",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Historia de la Filosofia"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Relaciones Laborales y Recursos Humanos": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Trabajo Social": {
+    "p02": [
+      "Historia de la Filosofia",
+      "Matematicas Aplicadas a las CCSS"
+    ],
+    "p01": [
+      "Geografia",
+      "Biologia"
+    ]
+  },
+  "Universidad de La Rioja||Grado en Turismo": {
+    "p02": [
+      "Matematicas Aplicadas a las CCSS",
+      "Empresa y Diseno de Modelos de Negocio"
+    ],
+    "p01": [
+      "Geografia",
+      "Matematicas II"
+    ]
+  }
+}

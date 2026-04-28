@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "comunidad": "Cantabria",
+    "provincia": "Cantabria",
+    "universidad": "Escuelas Universitarias Gimbernat y Tomás Cerdá"
+  },
+  "carreras": {
+    "General": {
+      "Grado en Fisioterapia": 6.034,
+      "Grado en Logopedia": 5.0
+    }
+  }
+}

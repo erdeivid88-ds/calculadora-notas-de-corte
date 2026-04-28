@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador Universidades Andalucía</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="app-shell">
+    <section class="hero">
+      <div class="hero-overlay">
+        <p class="eyebrow">España 2026</p>
+        <h1>Calcula tu acceso universitario</h1>
+      </div>
+    </section>
+
+    <section class="content-grid">
+      <aside class="photo-panel">
+        <div class="photo-tile tile-1"></div>
+        <div class="photo-tile tile-2"></div>
+      </aside>
+
+      <section class="form-panel">
+        <div class="field">
+          <label for="comunidad">Comunidad Autonoma</label>
+          <select id="comunidad" onchange="cargarProvincias()"></select>
+        </div>
+        <div class="field">
+          <label for="provincia">Provincia</label>
+          <select id="provincia" onchange="cargarUniversidades()"></select>
+        </div>
+        <div class="field">
+          <label for="universidad">Universidad</label>
+          <select id="universidad" onchange="cargarCarreras()"></select>
+        </div>
+        <div class="field">
+          <label for="carrera">Grado</label>
+          <select id="carrera"></select>
+        </div>
+
+        <div class="separator"></div>
+
+        <div class="field">
+          <label for="media_bach">Media Bachillerato</label>
+          <input id="media_bach" type="number" placeholder="Ej. 8.6" min="0" max="10" step="0.01">
+        </div>
+
+        <div class="field-grid">
+          <div class="field">
+            <label for="ob">Fase obligatoria</label>
+            <input id="ob" type="number" placeholder="Ej. 7.2" min="0" max="10" step="0.01">
+          </div>
+        </div>
+
+        <div class="field-grid">
+          <div class="field">
+            <label for="asignatura1">Especifica 1 (asignatura)</label>
+            <select id="asignatura1"></select>
+          </div>
+          <div class="field">
+            <label for="e1">Nota especifica 1</label>
+            <input id="e1" type="number" placeholder="Ej. 8.5" min="0" max="10" step="0.01">
+          </div>
+        </div>
+
+        <div class="field-grid">
+          <div class="field">
+            <label for="asignatura2">Especifica 2 (asignatura)</label>
+            <select id="asignatura2"></select>
+          </div>
+          <div class="field">
+            <label for="e2">Nota especifica 2</label>
+            <input id="e2" type="number" placeholder="Ej. 9.1" min="0" max="10" step="0.01">
+          </div>
+        </div>
+
+        <button class="cta" onclick="calcular()">Calcular</button>
+
+        <h2 id="resultado" class="resultado"></h2>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

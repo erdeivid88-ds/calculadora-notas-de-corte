@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "comunidad": "Andalucía",
+    "provincia": "Jaén",
+    "universidad": "Universidad de Jaén"
+  },
+  "carreras": {
+    "General": {
+      "Grado en Enfermería": 11.992,
+      "Grado en Medicina": 13.066
+    }
+  }
+}

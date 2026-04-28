@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "comunidad": "Castilla y León",
+    "provincia": "Segovia",
+    "universidad": "Universidad de Valladolid"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Física + Química": 11.753,
+      "Grado en Biomedicina y Terapias Avanzadas": 12.769,
+      "Grado en Ciencias de la Actividad Física y del Deporte": 10.253,
+      "Grado en Enfermería": 10.806,
+      "Grado en Fisioterapia": 10.303,
+      "Grado en Física": 11.265,
+      "Grado en Ingeniería Biomédica": 12.062,
+      "Grado en Matemáticas": 11.988,
+      "Grado en Medicina": 12.72,
+      "Programa de Estudios Conjunto de Grado en Derecho y Grado en Administración y Dirección de Empresas": 10.276,
+      "Programa de Estudios Conjunto de Grado en Estadística y Grado en Ingeniería Informática": 11.046,
+      "Programa de Estudios Conjunto de Grado en Matemáticas + Grado en Física": 13.35,
+      "Programa de Estudios Conjunto de Grado en Matemáticas y Grado en Ingeniería Informática de Servicios y Aplicaciones": 10.952
+    }
+  }
+}

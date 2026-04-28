@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "comunidad": "Castilla-La Mancha",
+    "provincia": "Albacete",
+    "universidad": "Universidad de Castilla - La Mancha"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Derecho + Administración y Dirección de Empresas": 7.154,
+      "Doble Grado en Derecho + Estudios Internacionales": 11.2,
+      "Doble Grado en Enfermería + Podología": 11.136,
+      "Doble Grado en Ingeniería Agrícola y Agroalimentaria + Biotecnología": 10.064,
+      "Doble Grado en Ingeniería Informática + Administración y Dirección de Empresas": 7.599,
+      "Doble Grado en Maestro en Educación Primaria + Maestro en Educación Infantil": 9.34,
+      "Grado en Arquitectura": 9.004,
+      "Grado en Bioquímica": 10.628,
+      "Grado en Biotecnología": 10.032,
+      "Grado en Ciencias de la Actividad Física y del Deporte": 9.786,
+      "Grado en Criminología": 8.585,
+      "Grado en Enfermería": 10.989,
+      "Grado en Estudios Internacionales": 7.45,
+      "Grado en Farmacia": 10.364,
+      "Grado en Fisioterapia": 10.749,
+      "Grado en Física": 9.728,
+      "Grado en Ingeniería Aeroespacial": 11.91,
+      "Grado en Ingeniería Biomédica": 10.4,
+      "Grado en Ingeniería Electrónica Industrial y Automática": 7.028,
+      "Grado en Ingeniería Electrónica Industrial y Autómatica": 8.514,
+      "Grado en Ingeniería Mecánica": 7.44,
+      "Grado en Maestro en Educación Infantil": 7.5,
+      "Grado en Maestro en Educación Primaria": 7.674,
+      "Grado en Matemáticas": 10.786,
+      "Grado en Medicina": 12.798,
+      "Grado en Podología": 8.666,
+      "Grado en Psicología": 11.189,
+      "Grado en Terapia Ocupacional": 7.352
+    }
+  }
+}

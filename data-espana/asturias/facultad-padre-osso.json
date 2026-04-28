@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "comunidad": "Asturias",
+    "provincia": "Asturias",
+    "universidad": "Facultad Padre Ossó"
+  },
+  "carreras": {
+    "General": {
+      "Grado en Maestro en Educación Infantil": 7.682,
+      "Grado en Maestro en Educación Primaria": 8.316,
+      "Grado en Terapia Ocupacional": 6.57
+    }
+  }
+}

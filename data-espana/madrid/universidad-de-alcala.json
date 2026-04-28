@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "comunidad": "Madrid",
+    "provincia": "Madrid",
+    "universidad": "Universidad de Alcalá"
+  },
+  "carreras": {
+    "General": {
+      "Grado en Medicina": 12.871
+    }
+  }
+}

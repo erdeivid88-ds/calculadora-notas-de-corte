@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "comunidad": "Islas Baleares",
+    "provincia": "Baleares",
+    "universidad": "Universitat de les Illes Balears"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Administración de Empresas + Derecho": 9.23,
+      "Doble Grado en Administración de Empresas + Turismo": 5.0,
+      "Doble Grado en Economía + Turismo": 5.0,
+      "Doble Grado en Maestro de Educación Infantil + Maestro de Educación Primaria": 6.282,
+      "Doble Grado en Matemáticas + Ingeniería Informática": 10.92,
+      "Doble Grado en Matemáticas + Ingeniería Telemática": 8.94,
+      "Grado en Administración de Empresas": 5.0,
+      "Grado en Biología": 7.35,
+      "Grado en Bioquímica": 8.41,
+      "Grado en Ciencias de la Actividad Física y del Deporte": 10.1,
+      "Grado en Derecho": 5.0,
+      "Grado en Economía": 5.0,
+      "Grado en Edificación": 7.98,
+      "Grado en Educación Infantil": 5.56,
+      "Grado en Educación Primaria": 5.0,
+      "Grado en Educación Social": 6.46,
+      "Grado en Enfermería": 9.86,
+      "Grado en Estudios Ingleses": 5.9,
+      "Grado en Farmacia": 10.54,
+      "Grado en Filosofía": 5.0,
+      "Grado en Fisioterapia": 9.65,
+      "Grado en Física": 7.85,
+      "Grado en Geografía": 5.0,
+      "Grado en Historia": 5.0,
+      "Grado en Historia del Arte": 5.0,
+      "Grado en Ingeniería Agroalimentaria y del Medio Rural": 5.5,
+      "Grado en Ingeniería Electrónica Industrial y Autómatica": 7.04,
+      "Grado en Ingeniería Informática": 5.0,
+      "Grado en Ingeniería Telemática": 5.0,
+      "Grado en Lengua y Literatura Catalanas": 5.0,
+      "Grado en Lengua y Literatura Españolas": 5.0,
+      "Grado en Matemáticas": 7.988,
+      "Grado en Medicina": 12.51,
+      "Grado en Pedagogía": 5.84,
+      "Grado en Psicología": 9.22,
+      "Grado en Química": 6.466,
+      "Grado en Relaciones Laborales": 5.0,
+      "Grado en Trabajo Social": 6.23,
+      "Grado en Turismo": 5.0
+    }
+  }
+}

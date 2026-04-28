@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "comunidad": "Galicia",
+    "provincia": "A Coruña",
+    "universidad": "E.U. de Enfermería A Coruña"
+  },
+  "carreras": {
+    "General": {
+      "Grado en Enfermería": 11.05
+    }
+  }
+}

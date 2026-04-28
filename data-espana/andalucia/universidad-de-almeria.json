@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "comunidad": "Andalucía",
+    "provincia": "Almería",
+    "universidad": "Universidad de Almería"
+  },
+  "carreras": {
+    "General": {
+      "Grado en Enfermería": 12.006,
+      "Grado en Medicina": 13.069
+    }
+  }
+}

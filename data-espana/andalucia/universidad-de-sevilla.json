@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "comunidad": "Andalucía",
+    "provincia": "Sevilla",
+    "universidad": "Universidad de Sevilla"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Administración y Dirección de Empresas (ADE) + Finanzas y Contabilidad": 12.564,
+      "Doble Grado en Educación Infantil + Educación Primaria": 12.758,
+      "Doble Grado en Estadística + Finanzas y Contabilidad": 12.728,
+      "Doble Grado en Fisioterapia + Ciencias de la Actividad Física y del Deporte": 13.291,
+      "Doble Grado en Física + Matemáticas": 13.59,
+      "Doble Grado en Historia + Historia del Arte": 12.142,
+      "Doble Grado en Ingeniería Informática - Tecnología Informática + Matemáticas": 13.25,
+      "Doble Grado en Ingeniería en Diseño Industrial y Desarrollo del Producto + Ingeniería Mecánica": 12.278,
+      "Doble Grado en Matemáticas + Estadística": 13.08,
+      "Grado en Biomedicina Básica y Experimental": 13.051,
+      "Grado en Bioquímica (interuniversitario US-UMA)": 12.365,
+      "Grado en Enfermería": 12.53,
+      "Grado en Fisioterapia": 12.46,
+      "Grado en Física": 11.95,
+      "Grado en Ingeniería Aeroespacial": 13.143,
+      "Grado en Medicina": 13.335,
+      "Grado en Odontología": 13.21
+    }
+  }
+}

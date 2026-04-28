@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "comunidad": "Castilla y León",
+    "provincia": "León",
+    "universidad": "Universidad de León"
+  },
+  "carreras": {
+    "General": {
+      "Grado en Biotecnología": 11.704,
+      "Grado en Ciencias de la Actividad Física y del Deporte": 10.52,
+      "Grado en Enfermería": 11.016,
+      "Grado en Fisioterapia": 10.744,
+      "Grado en Ingeniería Aeroespacial": 12.669,
+      "Grado en Ingeniería de Datos e Inteligencia Artificial": 10.786,
+      "Grado en Veterinaria": 11.42
+    }
+  }
+}

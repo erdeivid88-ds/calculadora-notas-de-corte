@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "comunidad": "Cataluña",
+    "provincia": "Girona",
+    "universidad": "Universitat de Girona"
+  },
+  "carreras": {
+    "General": {
+      "Grado en Medicina": 12.362
+    }
+  }
+}

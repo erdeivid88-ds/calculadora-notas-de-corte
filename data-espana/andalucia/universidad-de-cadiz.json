@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "comunidad": "Andalucía",
+    "provincia": "Cádiz",
+    "universidad": "Universidad de Cádiz"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Matemáticas + Ingeniería Informática": 12.857,
+      "Grado en Enfermería": 12.089,
+      "Grado en Ingeniería Aeroespacial": 12.471,
+      "Grado en Medicina": 13.157
+    }
+  }
+}

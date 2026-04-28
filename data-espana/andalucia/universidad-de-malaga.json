@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "comunidad": "Andalucía",
+    "provincia": "Málaga",
+    "universidad": "Universidad de Málaga"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Ingeniería Informática + Matemáticas": 13.37,
+      "Grado en Ciberseguridad e Inteligencia Artificial": 12.304,
+      "Grado en Enfermería": 12.182,
+      "Grado en Fisioterapia": 11.953,
+      "Grado en Medicina": 13.133
+    }
+  }
+}

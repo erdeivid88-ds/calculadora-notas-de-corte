@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "comunidad": "Aragón",
+    "provincia": "Huesca",
+    "universidad": "Universidad de Zaragoza"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Derecho + Administración y Dirección de Empresas": 12.187,
+      "Doble Grado en Física + Matemáticas": 13.117,
+      "Doble Grado en Ingeniería Informática + Administración y Dirección de Empresas": 5.0,
+      "Doble Grado en Matemáticas + Ingeniería Informática": 12.78,
+      "Doble Grado en Nutrición Humana y Dietética + Ciencias de la Actividad Física y del Deporte": 10.239,
+      "Grado en Administración y Dirección de Empresas": 5.0,
+      "Grado en Bellas Artes": 5.0,
+      "Grado en Biotecnología": 11.985,
+      "Grado en Ciencia y Tecnología de los Alimentos": 8.83,
+      "Grado en Ciencias Ambientales": 5.0,
+      "Grado en Ciencias de la Actividad Física y del Deporte": 10.233,
+      "Grado en Derecho": 10.118,
+      "Grado en Enfermería": 11.679,
+      "Grado en Estudios Ingleses": 5.0,
+      "Grado en Estudios en Arquitectura": 9.565,
+      "Grado en Filología Hispánica": 5.0,
+      "Grado en Finanzas y Contabilidad": 5.0,
+      "Grado en Fisioterapia": 11.054,
+      "Grado en Física": 10.375,
+      "Grado en Geografía y Ordenación del Territorio": 5.0,
+      "Grado en Geología": 5.0,
+      "Grado en Gestión de Información y Contenidos Digitales": 5.0,
+      "Grado en Ingeniería Biomédica": 11.143,
+      "Grado en Ingeniería Electrónica y Automática": 5.0,
+      "Grado en Ingeniería Informática": 5.0,
+      "Grado en Ingeniería Mecánica": 5.0,
+      "Grado en Ingeniería de Tecnologías Industriales": 5.0,
+      "Grado en Ingeniería en Diseño Industrial y Desarrollo de Producto": 9.32,
+      "Grado en Lenguas Modernas": 5.0,
+      "Grado en Magisterio en Educación Infantil": 7.365,
+      "Grado en Magisterio en Educación Primaria": 8.841,
+      "Grado en Marketing e Investigación de Mercados": 6.774,
+      "Grado en Matemáticas": 10.006,
+      "Grado en Medicina": 12.592,
+      "Grado en Odontología": 12.45,
+      "Grado en Periodismo": 9.431,
+      "Grado en Psicología": 8.796,
+      "Grado en Terapia Ocupacional": 8.029,
+      "Grado en Veterinaria": 11.334,
+      "Grado en Óptica y Optometría": 5.0
+    }
+  }
+}

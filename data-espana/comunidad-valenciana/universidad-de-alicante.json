@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "comunidad": "Comunidad Valenciana",
+    "provincia": "Alicante",
+    "universidad": "Universidad de Alicante"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Derecho + Relaciones Internacionales (DERRI)": 11.921,
+      "Doble Grado en Física + Matemáticas (FISMAT)": 10.994,
+      "Grado en Enfermería": 11.07,
+      "Grado en Física": 11.03,
+      "Grado en Ingeniería Aeroespacial": 11.903,
+      "Grado en Ingeniería Biomédica": 11.198,
+      "Grado en Matemáticas": 11.166,
+      "Grado en Medicina": 12.718
+    }
+  }
+}

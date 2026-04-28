@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "comunidad": "Navarra",
+    "provincia": "Navarra",
+    "universidad": "Universidad de Navarra"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Administración y Dirección de Empresas + Derecho": null,
+      "Doble Grado en Filosofía + Periodismo": null,
+      "Doble Grado en Química + Bioquímica": null,
+      "Grado en Derecho + Global Law Program": null,
+      "Grado en Magisterio en Educación Primaria": null,
+      "Grado en Nutrición Humana y Dietética": null,
+      "Grado en Pedagogía": null,
+      "Grado en Psicología": null,
+      "Grado en Relaciones Internacionales + Derecho": null
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "comunidad": "Ceuta y Melilla",
+    "provincia": "Ceuta",
+    "universidad": "Universidad de Granada"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Administración y Dirección de Empresas + Derecho": 5.0,
+      "Doble Grado en Educación Primaria + Ciencias de la Actividad Física y del Deporte": 5.0,
+      "Grado en Administración y Dirección de Empresas": 5.0,
+      "Grado en Ciencia de Datos e Inteligencia Artificial": 5.0,
+      "Grado en Educación Infantil": 5.0,
+      "Grado en Educación Primaria": 5.0,
+      "Grado en Educación Social": 5.0,
+      "Grado en Enfermería": 10.754,
+      "Grado en Fisioterapia": 10.039,
+      "Grado en Ingeniería Informática": 5.0,
+      "Grado en Relaciones Laborales y Recursos Humanos": 5.0
+    }
+  }
+}

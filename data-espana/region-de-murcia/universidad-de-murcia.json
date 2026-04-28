@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "comunidad": "Región de Murcia",
+    "provincia": "Murcia",
+    "universidad": "Universidad de Murcia"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Ciencias de la Actividad Física y del Deporte + Nutrición Humana y Dietética": 9.96,
+      "Doble Grado en Criminología + Grado en Seguridad": 7.985,
+      "Doble Grado en Educación Infantil + Educación Primaria": 10.35,
+      "Doble Grado en Educación Primaria + Ciencias de la Actividad Física y del Deporte": 10.2,
+      "Doble Grado en Matemáticas + Física": 12.802,
+      "Doble Grado en Química + Ingeniería Química": 10.758,
+      "Grado en Biología": 9.056,
+      "Grado en Bioquímica": 9.51,
+      "Grado en Biotecnología": 11.232,
+      "Grado en Ciencia e Ingeniería de Datos": 12.074,
+      "Grado en Ciencias de la Actividad Física y del Deporte": 9.301,
+      "Grado en Comunicación Audiovisual": 6.77,
+      "Grado en Criminología": 9.634,
+      "Grado en Derecho": 8.489,
+      "Grado en Educación Infantil": 9.592,
+      "Grado en Educación Primaria": 9.77,
+      "Grado en Enfermería": 11.615,
+      "Grado en Farmacia": 10.927,
+      "Grado en Fisioterapia": 10.474,
+      "Grado en Física": 11.569,
+      "Grado en Ingeniería Informática": 8.157,
+      "Grado en Marketing": 8.436,
+      "Grado en Matemáticas": 11.618,
+      "Grado en Medicina": 12.965,
+      "Grado en Odontología": 12.548,
+      "Grado en Psicología": 8.685,
+      "Grado en Publicidad y Relaciones Públicas": 7.07,
+      "Grado en Química": 7.068,
+      "Grado en Traducción e Interpretación (Inglés)": 9.742,
+      "Grado en Veterinaria": 11.34,
+      "Programa de Estudios Simultáneos en Administración y Dirección de Empresas + Derecho": 10.594,
+      "Programa de Estudios Simultáneos en Matemáticas + Ingeniería Informática": 9.924
+    }
+  }
+}

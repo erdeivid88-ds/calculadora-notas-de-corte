@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "comunidad": "Comunidad Valenciana",
+    "provincia": "Alicante",
+    "universidad": "Universidad Miguel Hernández de Elche"
+  },
+  "carreras": {
+    "General": {
+      "Grado en Medicina": 12.75
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "comunidad": "Cataluña",
+    "provincia": "Barcelona",
+    "universidad": "Universitat Autònoma de Barcelona"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Derecho + Relaciones Internacionales": 12.681,
+      "Doble Grado en Economía + Matemática Computacional y Analítica de Datos": 11.402,
+      "Doble Grado en Física + Matemáticas": 13.34,
+      "Doble Grado en Física + Química": 12.06,
+      "Grado en Biotecnología": 11.506,
+      "Grado en Ciencias Biomédicas": 12.367,
+      "Grado en Física": 12.034,
+      "Grado en Matemáticas": 11.908,
+      "Grado en Medicina": 12.389,
+      "Grado en Relaciones Internacionales": 11.55,
+      "Grado en Veterinaria": 11.994
+    }
+  }
+}

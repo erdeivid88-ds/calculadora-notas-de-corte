@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "comunidad": "Andalucía",
+    "provincia": "Huelva",
+    "universidad": "Universidad de Huelva"
+  },
+  "carreras": {
+    "General": {
+      "Grado en Medicina": 13.063
+    }
+  }
+}

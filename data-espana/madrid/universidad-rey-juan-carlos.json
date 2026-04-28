@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "comunidad": "Madrid",
+    "provincia": "Madrid",
+    "universidad": "Universidad Rey Juan Carlos"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Criminología + Derecho": 12.433,
+      "Doble Grado en Derecho + Relaciones Internacionales": 13.061,
+      "Doble Grado en Economía + Matemáticas": 12.489,
+      "Doble Grado en Ingeniería Informática + Matemáticas": 13.089,
+      "Doble Grado en Ingeniería del Software + Matemáticas": 12.604,
+      "Doble Grado en Publicidad y Relaciones Públicas + Marketing": 12.329,
+      "Doble Grado en Relaciones Internacionales (inglés) + Protocolo y Organización de Eventos": 12.369,
+      "Grado en Ingeniería Biomédica": 12.339,
+      "Grado en Medicina": 12.932,
+      "Grado en Odontología": 12.59
+    }
+  }
+}

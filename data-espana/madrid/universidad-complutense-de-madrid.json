@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "comunidad": "Madrid",
+    "provincia": "Madrid",
+    "universidad": "Universidad Complutense de Madrid"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Economía + Matemáticas y Ciencia de Datos": 12.716,
+      "Doble Grado en Ingeniería Informática + Matemáticas": 13.465,
+      "Doble Grado en Matemáticas + Física": 13.698,
+      "Doble Grado en Química + Bioquímica": 12.617,
+      "Grado en Ingeniería Matemática": 12.625,
+      "Grado en Ingeniería de Datos e Inteligencia Artificial": 12.775,
+      "Grado en Medicina": 13.1,
+      "Grado en Odontología": 12.652
+    }
+  }
+}

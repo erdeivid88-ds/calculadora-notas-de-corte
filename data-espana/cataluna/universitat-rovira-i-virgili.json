@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "comunidad": "Cataluña",
+    "provincia": "Tarragona",
+    "universidad": "Universitat Rovira i Virgili"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Biotecnología + Bioquímica y Biología Molecular": 12.18,
+      "Grado en Ingeniería Matemática y Física": 11.81,
+      "Grado en Medicina": 12.36
+    }
+  }
+}

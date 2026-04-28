@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "comunidad": "Comunidad Valenciana",
+    "provincia": "Castellón",
+    "universidad": "Universitat Jaume I"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Maestro/a en Educación Infantil + Educación Primaria": 11.894,
+      "Grado en Bioquímica y Biología Molecular": 11.926,
+      "Grado en Economía de la Empresa Internacional (International Business Economics)": 11.169,
+      "Grado en Enfermería": 11.798,
+      "Grado en Matemática Computacional": 11.03,
+      "Grado en Medicina": 13.085
+    }
+  }
+}

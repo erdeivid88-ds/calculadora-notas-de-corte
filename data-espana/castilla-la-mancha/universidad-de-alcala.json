@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "comunidad": "Castilla-La Mancha",
+    "provincia": "Guadalajara",
+    "universidad": "Universidad de Alcalá"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Magisterio de Educación Infantil + Magisterio de Educación Primaria (Guadalajara)": 9.36,
+      "Grado en Administración y Dirección de Empresas": 7.882,
+      "Grado en Arquitectura Técnica y Edificación": 7.707,
+      "Grado en Comunicación Audiovisual": 7.89,
+      "Grado en Enfermería": 11.1,
+      "Grado en Magisterio de Educación Infantil": 8.253,
+      "Grado en Magisterio de Educación Primaria": 8.7,
+      "Grado en Matemáticas y Computación": 10.064
+    }
+  }
+}

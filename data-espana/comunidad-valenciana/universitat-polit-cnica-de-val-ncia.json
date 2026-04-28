@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "comunidad": "Comunidad Valenciana",
+    "provincia": "Valencia",
+    "universidad": "Universitat Politècnica de València"
+  },
+  "carreras": {
+    "General": {
+      "Doble Grado en Biotecnología + Química": 12.164,
+      "Doble Grado en Ciencia de Datos + Ingeniería de Organización Industrial": 12.45,
+      "Doble grado en Matemáticas + Administración y Dirección de Empresas": 11.948,
+      "Doble grado en Matemáticas + Ingeniería Civil": 11.194,
+      "Doble grado en Matemáticas + Ingeniería Informática": 13.016,
+      "Doble grado en Matemáticas + Ingeniería de Tecnologías y Servicios de Telecomunicación": 11.612,
+      "Grado en Biotecnología": 11.76,
+      "Grado en Diseño y Tecnologías Creativas": 11.026,
+      "Grado en Ingeniería Aeroespacial": 12.942,
+      "Grado en Ingeniería Biomédica": 12.172,
+      "Grado en Ingeniería Física": 11.416,
+      "Grado en Ingeniería Mecánica": 11.824,
+      "Grado en Ingeniería de Organización Industrial": 11.052,
+      "PARS en Ingeniería Aeronáutica (Grado en Ingeniería Aeroespacial + Máster Universitario en Ingeniería Aeronáutica)": 13.232,
+      "PARS en Ingeniería Industrial (Grado en Ingeniería en Tecnologías Industriales + Máster Universitario en Ingeniería Industrial)": 11.622,
+      "PARS en Ingeniería Química (Grado en Ingeniería Química + Máster Universitario en Ingeniería Química)": 11.86
+    }
+  }
+}
